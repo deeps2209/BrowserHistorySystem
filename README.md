@@ -1,4 +1,4 @@
-# Web Browser History Management System (25BCS305)
+# Web Browser History Management System (25BCSL307A)
 
 A menu-driven C program demonstrating browser **Back** and **Forward** navigation using two array-based stacks and a character array for the current URL.
 
